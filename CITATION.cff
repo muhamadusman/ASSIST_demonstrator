@@ -3,16 +3,16 @@ message: "If you use this code in your research, please cite our paper."
 title: "ASSIST Demonstrator"
 type: software
 authors:
-  - family-names: "Usman Akbar"
-    given-names: "Muhammad"
+  - family-names: "Akbar"
+    given-names: "Muhammad Usman"
 repository-code: "https://github.com/muhamadusman/ASSIST_demonstrator"
 license: Apache-2.0
 preferred-citation:
   type: article
   title: "Brain tumor segmentation using synthetic MR images - A comparison of GANs and diffusion models"
   authors:
-    - family-names: "Usman Akbar"
-      given-names: "Muhammad"
+    - family-names: "Akbar"
+      given-names: "Muhammad Usman"
     - family-names: "Larsson"
       given-names: "Måns"
     - family-names: "Blystad"
