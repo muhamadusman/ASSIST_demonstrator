@@ -67,7 +67,7 @@ Place the `.dcm` files for **one examination** directly in the input folder, wit
 
 | Sequence | Name must contain |
 | --- | --- |
-| T1-weighted | `Sag 3D T1` |
+| T1-weighted | `Sag 3D T1 a` |
 | T1-weighted with contrast | `Sag 3D T1 GD` |
 | T2-weighted with contrast | `Ax T2 GD` |
 | T2 FLAIR | `Sag 3D T2 flair` |
