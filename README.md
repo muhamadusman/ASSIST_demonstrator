@@ -19,7 +19,9 @@ Radiotherapy starts with imaging, followed by segmentation of organs at risk and
 This demonstrator automates the segmentation step for brain MRI. It takes a folder of DICOM images, runs all preprocessing and segmentation, and returns an RTSTRUCT file that a treatment planning system can import. It was developed in the ASSIST project to run as an app on a SAINT server, which receives images from the scanner and forwards the result. It can also be run on its own with Docker.
 
 <p align="center">
-  <img src="images/assist_demonstrator_workflow.svg" width="900" alt="ASSIST demonstrator workflow. An MRI scanner sends DICOM images to a SAINT server, which selects the ASSIST demonstrator app and sends the resulting RTSTRUCT to the treatment planning system. Inside the Docker container there are six steps: convert, prepare, segment, upsample, clean and export.">
+  <img src="images/assist_demonstrator_workflow.png" width="900" alt="ASSIST demonstrator workflow. An MRI scanner sends DICOM images to a SAINT server, which selects the ASSIST demonstrator app and sends the resulting RTSTRUCT to the treatment planning system. Inside the Docker container there are six steps, each illustrated with a brain MR slice: convert, prepare, segment, upsample, clean and export.">
+  <br>
+  <sub>The brain images are synthetic samples from the <a href="https://github.com/muhamadusman/Assist">Assist</a> repository. The segmentations are illustrative, not output from this pipeline.</sub>
 </p>
 
 > [!IMPORTANT]
