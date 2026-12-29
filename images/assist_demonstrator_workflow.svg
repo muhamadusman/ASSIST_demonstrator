@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 610" width="1240" height="610" font-family="Helvetica, Arial, sans-serif" role="img"><title>ASSIST demonstrator workflow</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2d3d"/></marker></defs><rect width="1240" height="610" fill="#ffffff"/><rect x="30" y="95" width="150" height="110" rx="10" fill="#f3f5f7" stroke="#8a99a8" stroke-width="1.5"/>
+<text x="105" y="145" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">MRI</text>
+<text x="105" y="168" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">scanner</text>
+<rect x="280" y="30" width="680" height="200" rx="16" fill="#f3f5f7" stroke="#8a99a8" stroke-width="1.5"/>
+<text x="300" y="60" font-size="18" fill="#1f2d3d" text-anchor="start" font-weight="700">SAINT server</text>
+<rect x="305" y="115" width="130" height="70" rx="10" fill="#ffffff" stroke="#8a99a8" stroke-width="1.5"/>
+<text x="370.0" y="145" font-size="16" fill="#1f2d3d" text-anchor="middle">Receive</text>
+<text x="370.0" y="166" font-size="16" fill="#1f2d3d" text-anchor="middle">DICOM</text>
+<rect x="485" y="115" width="130" height="70" rx="10" fill="#ffffff" stroke="#8a99a8" stroke-width="1.5"/>
+<text x="550.0" y="145" font-size="16" fill="#1f2d3d" text-anchor="middle">Select</text>
+<text x="550.0" y="166" font-size="16" fill="#1f2d3d" text-anchor="middle">app</text>
+<rect x="850" y="115" width="90" height="70" rx="10" fill="#ffffff" stroke="#8a99a8" stroke-width="1.5"/>
+<text x="895.0" y="145" font-size="16" fill="#1f2d3d" text-anchor="middle">Send</text>
+<text x="895.0" y="166" font-size="16" fill="#1f2d3d" text-anchor="middle">result</text>
+<rect x="665" y="100" width="135" height="100" rx="10" fill="#1f5f99" stroke="#1f5f99" stroke-width="1.5"/>
+<text x="732.5" y="145" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">ASSIST</text>
+<text x="732.5" y="167" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">demonstrator</text>
+<rect x="1060" y="95" width="150" height="110" rx="10" fill="#f3f5f7" stroke="#8a99a8" stroke-width="1.5"/>
+<text x="1135" y="134" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Treatment</text>
+<text x="1135" y="157" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">planning</text>
+<text x="1135" y="180" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">system</text>
+<line x1="180" y1="150" x2="303" y2="150" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<text x="230" y="138" font-size="14" fill="#52616f" text-anchor="middle">DICOM</text>
+<line x1="435" y1="150" x2="483" y2="150" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<line x1="615" y1="150" x2="663" y2="150" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<line x1="800" y1="150" x2="848" y2="150" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<line x1="940" y1="150" x2="1058" y2="150" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<text x="1010" y="138" font-size="14" fill="#52616f" text-anchor="middle">RTSTRUCT</text>
+<path d="M665 200 L30 290 L1210 290 L800 200 Z" fill="#1f5f99" opacity="0.10"/>
+<rect x="30" y="290" width="1180" height="290" rx="16" fill="#e8f1fa" stroke="#1f5f99" stroke-width="1.5"/>
+<text x="55" y="325" font-size="18" fill="#1f5f99" text-anchor="start" font-weight="700">Inside the Docker container</text>
+<rect x="64.0" y="350" width="162" height="200" rx="10" fill="#ffffff" stroke="#1f5f99" stroke-width="1.5"/>
+<circle cx="145.0" cy="385" r="17" fill="#1f5f99"/>
+<text x="145.0" y="391" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="145.0" y="432" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Convert</text>
+<text x="145.0" y="462" font-size="14.5" fill="#52616f" text-anchor="middle">DICOM series</text>
+<text x="145.0" y="483" font-size="14.5" fill="#52616f" text-anchor="middle">to NIfTI volumes</text>
+<line x1="226.0" y1="450" x2="252.0" y2="450" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="254.0" y="350" width="162" height="200" rx="10" fill="#ffffff" stroke="#1f5f99" stroke-width="1.5"/>
+<circle cx="335.0" cy="385" r="17" fill="#1f5f99"/>
+<text x="335.0" y="391" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="335.0" y="432" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Prepare</text>
+<text x="335.0" y="462" font-size="14.5" fill="#52616f" text-anchor="middle">Select 4 sequences,</text>
+<text x="335.0" y="483" font-size="14.5" fill="#52616f" text-anchor="middle">resample, normalize</text>
+<text x="335.0" y="504" font-size="14.5" fill="#52616f" text-anchor="middle">and stack</text>
+<line x1="416.0" y1="450" x2="442.0" y2="450" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="444.0" y="350" width="162" height="200" rx="10" fill="#ffffff" stroke="#1f5f99" stroke-width="1.5"/>
+<circle cx="525.0" cy="385" r="17" fill="#1f5f99"/>
+<text x="525.0" y="391" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="525.0" y="432" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Segment</text>
+<text x="525.0" y="462" font-size="14.5" fill="#52616f" text-anchor="middle">3D SegResNet with</text>
+<text x="525.0" y="483" font-size="14.5" fill="#52616f" text-anchor="middle">sliding window</text>
+<text x="525.0" y="504" font-size="14.5" fill="#52616f" text-anchor="middle">inference</text>
+<line x1="606.0" y1="450" x2="632.0" y2="450" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="634.0" y="350" width="162" height="200" rx="10" fill="#ffffff" stroke="#1f5f99" stroke-width="1.5"/>
+<circle cx="715.0" cy="385" r="17" fill="#1f5f99"/>
+<text x="715.0" y="391" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="715.0" y="432" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Upsample</text>
+<text x="715.0" y="462" font-size="14.5" fill="#52616f" text-anchor="middle">Return mask to the</text>
+<text x="715.0" y="483" font-size="14.5" fill="#52616f" text-anchor="middle">original resolution</text>
+<line x1="796.0" y1="450" x2="822.0" y2="450" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="824.0" y="350" width="162" height="200" rx="10" fill="#ffffff" stroke="#1f5f99" stroke-width="1.5"/>
+<circle cx="905.0" cy="385" r="17" fill="#1f5f99"/>
+<text x="905.0" y="391" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="905.0" y="432" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Clean</text>
+<text x="905.0" y="462" font-size="14.5" fill="#52616f" text-anchor="middle">Keep the largest</text>
+<text x="905.0" y="483" font-size="14.5" fill="#52616f" text-anchor="middle">connected region</text>
+<line x1="986.0" y1="450" x2="1012.0" y2="450" stroke="#1f2d3d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1014.0" y="350" width="162" height="200" rx="10" fill="#ffffff" stroke="#1f5f99" stroke-width="1.5"/>
+<circle cx="1095.0" cy="385" r="17" fill="#1f5f99"/>
+<text x="1095.0" y="391" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<text x="1095.0" y="432" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="700">Export</text>
+<text x="1095.0" y="462" font-size="14.5" fill="#52616f" text-anchor="middle">Write RTSTRUCT</text>
+<text x="1095.0" y="483" font-size="14.5" fill="#52616f" text-anchor="middle">and completion flag</text></svg>
